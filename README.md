@@ -82,3 +82,4 @@ A premium Retrieval-Augmented Generation (RAG) application that allows you to up
 <img width="1112" height="676" alt="image" src="https://github.com/user-attachments/assets/aa3f0bf8-8994-432b-9048-2ec6a4e8d7de" />
 
 
+"# RAG-APP" 
