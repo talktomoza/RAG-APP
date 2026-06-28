@@ -1,4 +1,4 @@
-# MOZAHID Anti RAG 🚀
+#Rahul  Anti RAG 🚀
 ## FIRST METHOD
 A premium Retrieval-Augmented Generation (RAG) application that allows you to upload Excel or CSV files and ask questions about your data using DeepSeek (via OpenRouter) and the FAISS vector database.
 <img width="1644" height="919" alt="image" src="https://github.com/user-attachments/assets/b2fedb49-d037-407f-aedb-efff6697e3b8" />
